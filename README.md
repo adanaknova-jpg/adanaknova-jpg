@@ -1,5 +1,4 @@
-## Hi there 👋
-Hi, I'm Adana, an IT Professional☺
+Hi, I'm Josh, an IT Professional☺
 👨‍💻 Information Technology Projects:
 osTicket (Help Desk Ticketing System)
 osTicket: Prerequisites and Installation
