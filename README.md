@@ -6,6 +6,7 @@
   - [osTicket: Prerequisites and Installation](https://github.com/adanaknova-jpg/osticket-prereqs)
   - [osTicket: Post-Installation Configuration](https://github.com/adanaknova-jpg/post-install-config)
   - [osTicket: Ticket Lifecycle Examples](https://github.com/adanaknova-jpg/ticket-lifecycle)
+  - https://github.com/adanaknova-jpg/-Virtual-Private-Networks-in-Azure-VM
 - <b>Microsoft Azure</b>
   - [Configuring On-premises Active Directory within Azure VMs](https://github.com/adanaknova-jpg/configure-ad)
   - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/adanaknova-jpg/azure-network-protocols)
