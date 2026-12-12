@@ -1,6 +1,6 @@
 <h1>Hi, I'm Adana, an <a href="https://linkedin.com/in/adana-kasymakunova-5689321b7/">IT Professional</a>☺</h1>
 
-<h2>👨‍💻 Information Technology Projects:</h2>
+<h2>👨‍💻 Information Technology Project:</h2>
 
 - <b>Azure VM (Virtual Private Networks)</b>
 
