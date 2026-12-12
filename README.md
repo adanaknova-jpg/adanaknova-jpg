@@ -2,14 +2,10 @@
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
-- <b>osTicket (Help Desk Ticketing System)</b>
-  - [osTicket: Prerequisites and Installation](https://github.com/adanaknova-jpg/osticket-prereqs)
-  - [osTicket: Post-Installation Configuration](https://github.com/adanaknova-jpg/post-install-config)
-  - [osTicket: Ticket Lifecycle Examples](https://github.com/adanaknova-jpg/ticket-lifecycle)
+- <b>Azure VM (Virtual Private Networks)</b>
+
   - https://github.com/adanaknova-jpg/-Virtual-Private-Networks-in-Azure-VM
-- <b>Microsoft Azure</b>
-  - [Configuring On-premises Active Directory within Azure VMs](https://github.com/adanaknova-jpg/configure-ad)
-  - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/adanaknova-jpg/azure-network-protocols)
+
 
 <h2>🤳Connect with me:</h2>
 
